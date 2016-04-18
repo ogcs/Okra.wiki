@@ -1,3 +1,6 @@
+本文将介绍使用Okra框架帮助开发者快速搭建高性能应用程序Socket服务端。
+博主接触的网络游戏（包含但不限于网页, 手机）的服务端通信使用的协议基本上就Socket，Http或是WebSocket三种方式。
+本系列教程将介绍利用Okra框架这三种通信方式的示例。
 
 ### 1. 创建Executor
 
@@ -82,10 +85,6 @@ public class TcpServer extends TcpProtocolServer {
 <bean id="tcpServer" class="org.ogcs.okra.example.socket.TcpServer" init-method="start" destroy-method="stop">
     <constructor-arg name="port" value="${tcp.port}"/>
 </bean>
-```
-
-```java
-
 ```
 
 普通Java程序:
